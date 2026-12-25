@@ -8,6 +8,10 @@ This project predicts the estimated value of houses using a **Random Forest Regr
 
 The application provides a simple, interactive web interface where users can enter property details and receive an estimated house price.
 
+## Live Demo
+
+Try the application here: [EstateValue – Property Valuation](https://madhuri-house-price-prediction.streamlit.app/)
+
 ## ✨ Features
 
 - Data cleaning and preprocessing
